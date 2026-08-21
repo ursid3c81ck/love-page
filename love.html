@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .heart {
+            font-size: 220px;
+            animation: beat 1s infinite;
+        }
+
+        .text {
+            font-size: 55px;
+            font-weight: bold;
+            color: white;
+            text-shadow: 0 4px 10px #b84b63;
+        }
+
+        @keyframes beat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.18);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="heart">❤️</div>
+    <div class="text">LOVE U</div>
+
+</body>
+</html>
